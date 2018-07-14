@@ -6,11 +6,15 @@
 * [Ubuntu 正體中文站]()
 
 ## English ##
-After weeks of development and testing, I am thrilled to announce that the packaging work of the Git Cola has finally at its end.
+After weeks of development and testing, I am thrilled to announce that the packaging work of the Git Cola has finally reached its end.
 
 <https://snapcraft.io/git-cola>
 
-Git Cola is a graphical Git frontend developed by David Aguilar et. al., it provides easy access to core Git functionalities like partial staging, interactive rebasing and history visualization.  Also, it supports integration with external Git applications like Git Large File System and Git Annex.
+Git Cola is a graphical Git frontend developed by David Aguilar et. al., it provides easy access with core to advanced Git functionalities like staging, committing and history visualization to partial staging, interactive rebasing and integration with external Git applications like Git Large File System and Git Annex.
+
+Git Cola is actively maintained and constantly improving with daily to weekly frequency, and with its dependency on Python Qt binding makes it a viable target to be packaged as a snap that delivers a up-to-date and predictable experience to the users.  This snap packaging ships (most, if not) all of Git Cola's optional dependencies so it can also be used in Snap's confined environment.
+
+We are currently in the process of making this work upstream, which should happen shortly in the future.
 
 ### How to Install ###
 ```
@@ -46,7 +50,7 @@ https://forum.snapcraft.io/t/join-snapcrafters/1325
 
 <!--
 ## Taiwanese Chinese ##
-#成果發表 經過數週的開發與測試，我很高興地宣佈 Git Cola 的非官方Snap軟體包的打包工作已經告一段落。
+#成果發表 經過數週的開發與測試，我很高興地宣佈Git Cola的非官方Snap軟體包的打包工作已經告一段落。
 
 https://snapcraft.io/git-cola
 
