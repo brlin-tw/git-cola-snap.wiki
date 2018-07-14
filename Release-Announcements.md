@@ -14,7 +14,7 @@ Git Cola is a graphical Git frontend developed by David Aguilar et. al., it prov
 
 Git Cola is actively maintained and constantly improving with daily to weekly frequency, and with its dependency over a layer of Python Qt bindings makes it a viable target to be packaged as a snap that delivers an up-to-date and predictable user experience.  This snap packaging ships (most, if not) all of Git Cola's optional dependencies so it can also be used in Snap's confined environment.
 
-We are currently in the process of making this work upstream, which should happen shortly in the future.
+We are currently in the process of making this work upstream, which should happen shortly in the future.  Stay tuned for more updates!
 
 ### How to Install ###
 ```
