@@ -1,8 +1,8 @@
 ## Maintainence Links ##
-* [Ubuntu 正體中文社團]()
 * [PTT #Linux]()
-* [Ubuntu Forums]()
 * [Snapcraft Forums]()
+* [Ubuntu Forums]()
+* [Ubuntu 正體中文社團]()
 * [Ubuntu 正體中文站]()
 
 ## English ##
