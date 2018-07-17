@@ -4,7 +4,7 @@
 * [Snapcraft Forums](https://forum.snapcraft.io/t/git-cola-the-highly-caffeinated-git-gui/6410)
 * [Ubuntu Forums](https://ubuntuforums.org/showthread.php?t=2396510)
 * [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant/permalink/2140975882624389/)
-* [Ubuntu 正體中文站]()
+* [Ubuntu 正體中文站](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?topic_id=107746)
 
 ## English ##
 After weeks of development and testing, I am thrilled to announce that the packaging work of the Git Cola has finally reached its end.
