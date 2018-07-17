@@ -1,8 +1,9 @@
 ## Maintainence Links ##
+* [Git.tw](https://www.facebook.com/groups/git.tw/permalink/1792199867495340/)
 * [PTT #Linux]()
 * [Snapcraft Forums](https://forum.snapcraft.io/t/git-cola-the-highly-caffeinated-git-gui/6410)
 * [Ubuntu Forums](https://ubuntuforums.org/showthread.php?t=2396510)
-* [Ubuntu 正體中文社團]()
+* [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant/permalink/2140975882624389/)
 * [Ubuntu 正體中文站]()
 
 ## English ##
