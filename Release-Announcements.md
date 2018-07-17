@@ -1,7 +1,7 @@
 ## Maintainence Links ##
 * [PTT #Linux]()
-* [Snapcraft Forums]()
-* [Ubuntu Forums]()
+* [Snapcraft Forums](https://forum.snapcraft.io/t/git-cola-the-highly-caffeinated-git-gui/6410)
+* [Ubuntu Forums](https://ubuntuforums.org/showthread.php?t=2396510)
 * [Ubuntu 正體中文社團]()
 * [Ubuntu 正體中文站]()
 
